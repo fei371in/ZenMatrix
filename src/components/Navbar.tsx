@@ -53,6 +53,12 @@ export default function Navbar() {
             >
               Software Licenses
             </Link>
+            <Link
+              className="font-montserrat font-medium text-foreground hover:text-primary transition-colors px-3 py-2 rounded-md"
+              href="/erp"
+            >
+              Cloud Accounting & ERP
+            </Link>
           </div>
           <div className="flex items-center md:hidden">
             <button
@@ -130,6 +136,13 @@ export default function Navbar() {
               onClick={() => setIsMenuOpen(false)}
             >
               Software Licenses
+            </Link>
+            <Link
+              className="font-montserrat font-medium text-foreground hover:text-primary transition-colors block px-3 py-2 rounded-md"
+              href="/erp"
+              onClick={() => setIsMenuOpen(false)}
+            >
+              Cloud Accounting & ERP
             </Link>
           </div>
         </div>

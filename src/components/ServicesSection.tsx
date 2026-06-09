@@ -1,13 +1,6 @@
 import Link from "next/link";
 import { Card, CardContent, CardHeader, CardTitle, CardFooter } from "@/components/ui/card";
-import {
-  CloudIcon,
-  CodeBracketIcon,
-  ChartBarIcon,
-  FingerPrintIcon,
-  CubeIcon,
-  CpuChipIcon,
-} from "@heroicons/react/24/outline";
+import { Cloud, Code2, BarChart2, Fingerprint, Box, Cpu } from "lucide-react";
 
 export default function ServicesSection() {
   const services = [
@@ -16,42 +9,42 @@ export default function ServicesSection() {
       title: "Cloud Solutions",
       description:
         "Scalable cloud infrastructure that grows with your business. Our cloud solutions provide flexibility and reliability.",
-      icon: CloudIcon,
+      icon: Cloud,
     },
     {
       id: "development",
       title: "Software Development",
       description:
         "Custom software solutions designed to meet your specific business needs and streamline your operations.",
-      icon: CodeBracketIcon,
+      icon: Code2,
     },
     {
       id: "data",
       title: "Data Analytics",
       description:
         "Transform your data into actionable insights. Our analytics solutions help you make data-driven decisions.",
-      icon: ChartBarIcon,
+      icon: BarChart2,
     },
     {
       id: "intelligence",
       title: "Business Intelligence",
       description:
         "Gain strategic insights with our BI solutions. Visualize trends, monitor performance, and identify opportunities.",
-      icon: FingerPrintIcon,
+      icon: Fingerprint,
     },
     {
       id: "ai",
       title: "AI & Machine Learning",
       description:
         "Harness the power of AI to automate processes, predict outcomes, and enhance customer experiences.",
-      icon: CubeIcon,
+      icon: Box,
     },
     {
       id: "transformation",
       title: "Digital Transformation",
       description:
         "Strategically integrate digital technology into all areas of your business for fundamental change.",
-      icon: CpuChipIcon,
+      icon: Cpu,
     },
   ];
 
